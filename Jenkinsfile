@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     tools {
-        maven 'Maven 3.9'   // must match the Maven name in Jenkins Global Tool Config
+        maven 'Maven 3.9.11'   // must match the Maven name in Jenkins Global Tool Config
         jdk 'Java 21'       // must match the JDK name in Jenkins
     }
 
